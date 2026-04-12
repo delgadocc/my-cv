@@ -51,7 +51,7 @@ description: Cristhian C. Delgado F., Assistant Research Fellow at University of
 :::
 
 :::{card}
-:link: https://jupyterbook.org
+:link: /blog/satellite-methane-monitoring
 ![jupyter-book](pages/images/jupyter-book.webp)
 +++
 **Jupyter Book**
@@ -65,7 +65,7 @@ description: Cristhian C. Delgado F., Assistant Research Fellow at University of
 :::
 
 :::{card}
-:link: https://python.org
+:link: /blog/digital-disease-phenotyping
 ![python](pages/images/python.webp)
 +++
 **Python**

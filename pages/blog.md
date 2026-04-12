@@ -7,14 +7,9 @@ keywords:
   - Open-source
 ---
 
-# Blog
+# Portfolio
 
 Thoughts on data science, open-source software, and teaching.
-
-## Subscribe
-
-- [RSS feed](/rss.xml) (or [Atom](/atom.xml))
-- [LinkedIn](https://www.linkedin.com/in/username)
 
 ---
 
@@ -24,9 +19,20 @@ Thoughts on data science, open-source software, and teaching.
 
 ::::{grid} 1 1 2 2
 
-:::{card} Getting Started with MyST Markdown for Academic Websites
-:link: /blog/sample-post
-April 1, 2026 -- A guide to building academic websites with MyST Markdown, including CV PDF generation, blog support, and automated deployment.
+:::{card} Satellite-Based AI Emulators for Methane Monitoring
+:link: /blog/satellite-methane-monitoring
+Using satellite data and deep learning to emulate atmospheric transport models for fast, scalable estimation of agricultural methane emissions.
+:::
+
+:::{card} Digital Disease Phenotyping with UAVs
+:link: /blog/digital-disease-phenotyping
+Using UAV imagery and machine learning to detect Rice Hoja Blanca Virus and accelerate crop disease evaluation.
+:::
+
+:::{card} Geospatial App Development for Agricultural Data Systems
+:link: /blog/geospatial-app-development
+
+Designing a geospatial web application (FLAR-app V1.0) for agricultural data collection, farm management, and production cost tracking in rice systems.
 :::
 
 ::::
