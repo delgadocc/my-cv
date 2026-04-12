@@ -128,7 +128,7 @@ Their contributions were essential to advancing high-throughput phenotyping for 
 
 ## 🔗 More Information
 
-- [SpaceBase Challenge Presentation](https://ieeexplore.ieee.org/document/8897854/) 
+- [Conference Paper](https://ieeexplore.ieee.org/document/8897854/) 
 - [Drone-assisted breeding story (CIAT)](https://alliancebioversityciat.org/stories/how-drone-assisted-breeding-can-help-stop-rice-hoja-blanca-disease) 
 
 ---
