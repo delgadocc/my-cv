@@ -5,18 +5,15 @@ description: Contact information for collaboration, speaking invitations, or que
 
 # Contact
 
-Feel free to reach out for collaboration, speaking invitations, or questions about open-source software.
+For collaboration, speaking engagements, or general inquiries, please feel free to get in touch.
 
-**Email:** [jane.doe@example.com](mailto:jane.doe@example.com)
+**Email:** [cristhian.delgado@otago.ac.nz](cristhian.delgado@otago.ac.nz)
 
-**Phone:** +1-234-567-8901
+**Phone:** +64-220-020-5310
 
-**Office:** [123 Science Building](https://maps.google.com), Example University, Anytown, ST 12345
+**Office:** [AI-Lab](https://maps.app.goo.gl/k9i5uxDi25ZkUipG8), 133 Union Street East, Dunedin North, Dunedin 9016.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/username) |
-[Twitter](https://twitter.com/username) |
-[GitHub](https://github.com/username) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000)
+[LinkedIn](https://www.linkedin.com/in/ccdelgado) |
+[GitHub](https://github.com/delgadocc) |

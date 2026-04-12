@@ -9,8 +9,9 @@ keywords:
 
 # Teaching
 
-Dr. Doe teaches courses in computer science and data science at Example University.
+Cristhian Delgado contributes to teaching in areas of data science, spatial analysis, photogrammetry and remote sensing technologies.
 
+<!--
 ## Self-Paced Online Courses
 
 | Course | Title | Website |
@@ -19,17 +20,20 @@ Dr. Doe teaches courses in computer science and data science at Example Universi
 | DS 201 | Data Science Fundamentals | [Website](https://example.com/ds201) |
 
 ---
+-->
 
-## Courses at Example University
+## Courses at University of Otago
 
 | Course | Title | Semesters |
 |--------|-------|-----------|
-| CS 301 | Machine Learning | Fall 2023, Fall 2024, Fall 2025 |
-| CS 401 | Deep Learning | Spring 2024, Spring 2025 |
-| DS 501 | Advanced Data Science | Fall 2024 |
+| SURV 314 | 3D Reality Capture | Fall 2026 |
+| INFO 204 | Spatial Algorithms and Programming | Fall 2026 |
+| INFO 204 | Introduction to Data Science | Spring 2025, Spring 2024, Spring 2023 |
+| SURV 411 | Advanced Spatial Analysis and Modelling | Spring 2024, Spring 2025 |
+| SURV 309 | Introduction to Remote Sensing Technologies | Fall 2024, Fall 2023 |
 
 ---
-
+<!--
 ## Courses at Previous University
 
 | Course | Title | Semesters |
@@ -59,3 +63,4 @@ Dr. Doe teaches courses in computer science and data science at Example Universi
 | David Brown | M.S. | Computer vision applications | 2024 |
 
 :::
+-->

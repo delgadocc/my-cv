@@ -1,7 +1,7 @@
 ---
-title: Jane Doe
-subtitle: Open-Source Software Engineer & Data Scientist
-description: Jane Doe, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
+title: Cristhian C. Delgado F.
+subtitle: Geospatial Data Scientist
+description: Cristhian C. Delgado F., Assistant Research Fellow at University of Otago.
 # thumbnail: images/profile-thumbnail.webp
 ---
 
@@ -10,8 +10,8 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 4 4
 
-```{image} logo.png
-:alt: Jane Doe
+```{image} my-pic.jpg
+:alt: Cristhian C. Delgado F.
 :width: 95%
 ```
 
@@ -20,22 +20,19 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 8 8
 
-**Software Engineer** | **Data Scientist**
+**Research Assistant** | **Teaching Assistant**  
 
-[Department of Computer Science](https://example.com/cs), Example University
+[School of Computing](https://www.otago.ac.nz/school-of-computing/), University of Otago
 
-[123 Science Building](https://maps.google.com), Anytown, ST 12345
+[School of Surveying](https://www.otago.ac.nz/surveying/), University of Otago
 
-[jane.doe@example.com](mailto:jane.doe@example.com) | [example.com](https://example.com)
+[CEFGroup](https://blogs.otago.ac.nz/cefg/), University of Otago
 
-**Research Interests:** Data Science, Machine Learning, Open-Source Software Development, Cloud Computing
+**Research Interests:** Remote Sensing (RS), Artificial Intelligence (AI), Geographic Information Systems (GIS), Internet of Things (IoT).
 
 [CV (PDF)](cv.pdf) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000) |
-[LinkedIn](https://www.linkedin.com/in/username) |
-[GitHub](https://github.com/username) |
-[Twitter](https://twitter.com/username)
+[LinkedIn](https://www.linkedin.com/in/ccdelgado) |
+[GitHub](https://github.com/delgadocc) |
 
 :::
 ::::
@@ -77,7 +74,7 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 ::::
 
 ---
-
+<!--
 ## Highlights
 
 ::::{grid} 2 2 3 4
@@ -134,3 +131,4 @@ Latest updates and milestones
 - **2026-01-10** - Received Best Paper Award at Conference 2026
 
 [See all news →](pages/news)
+-->

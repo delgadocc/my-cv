@@ -1,6 +1,6 @@
 ---
 title: About
-description: Biography, education, and academic appointments of Jane Doe.
+description: Biography, education, and academic appointments of Cristhian C. Delgado F..
 keywords:
   - About
   - Biography
@@ -10,7 +10,7 @@ keywords:
 
 # About
 
-Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at Example University. Her research focuses on developing open-source tools for data science and machine learning. She is the creator and maintainer of several widely used open-source Python packages. Dr. Doe's work bridges software engineering, data science, and artificial intelligence to make large-scale data analytics more accessible, reproducible, and intelligent.
+Cristhian C. Delgado F. is an electronic engineer working at the intersection of artificial intelligence and remote sensing for environmental monitoring and sustainable agriculture. His work focuses on developing scalable data-driven tools and geospatial applications for real-world impact.
 
 ---
 
@@ -18,9 +18,9 @@ Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at 
 
 | Year | Degree | Institution | Dissertation/Thesis |
 |------|--------|-------------|---------------------|
-| 2020 | **Ph.D.** in Computer Science | Example University, USA | *Scalable machine learning for large-scale data analysis* |
-| 2016 | **M.S.** in Computer Science | Example University, USA | *Distributed computing frameworks for data-intensive applications* |
-| 2014 | **B.S.** in Computer Science | Example College, USA | *Efficient algorithms for graph processing* |
+| 2026 | **Ph.D.** in Computer Science | University of Otago, New Zealand | *Satellite-based AI Emulators for Efficient Monitoring of Agricultural Methane Emissions* |
+| 2019 | **M.S.** in Engineering | Pontificia Universidad Javeriana, Colombia | *Multispectral image quality assessment to enhance classification rates of Rice Hoja Blanca Virus in breeding programs* |
+| 2015 | **B.S.** in Electronic Engineering | Pontificia Universidad Javeriana, Colombia | *Computer vision and artificial intelligence system to monitor the quality in hand hygiene processes* |
 
 ---
 
@@ -28,6 +28,7 @@ Dr. Jane Doe is an Assistant Professor in the Department of Computer Science at 
 
 | Period | Position |
 |--------|----------|
-| 2023--present | Assistant Professor, Department of Computer Science, Example University |
-| 2020--2023 | Postdoctoral Researcher, Data Science Lab, Example Institute |
-| 2018--2020 | Research Assistant, Department of Computer Science, Example University |
+| 2025--present | Assistant Research Fellow, Climate & Energy Finance Group, University of Otago |
+| 2018--2020    | Research Assistant, Phenomics Platform, International Center for Tropical Agriculture (CIAT) |
+| 2016--2028    | Research Visitor, Phenomics Platform, International Center for Tropical Agriculture (CIAT) |
+| 2012--2014    | Research Assistant, R&D Department, Clinic La Estancia SA |

@@ -9,14 +9,12 @@ keywords:
 
 # Awards & Honors
 
-A selection of awards and honors recognizing contributions to open-source software, research, and education.
+Selected awards and honors recognizing academic excellence, international distinction, and contributions to research and technology with societal impact.
 
 | Year | Award |
 |------|-------|
-| 2026 | Outstanding Research Award, Example University |
-| 2025 | Best Paper Award, International Data Science Conference |
-| 2024 | Open Source Contributor Award, Open Source Foundation |
-| 2023 | Early Career Research Award, College of Sciences, Example University |
-| 2022 | Graduate Teaching Award, Department of Computer Science, Example University |
-| 2021 | NSF CAREER Award |
-| 2020 | Best Dissertation Award, Example University |
+| 2024 | Grand Prize, Space For Planet Earth Challenge |
+| 2023 | Fellowship, Google |
+| 2021 | Scholarship, Colombian Ministry of Sciences |
+| 2019 | Outstanding Thesis Award, School of Engineering and Science, Pontificia Universidad Javeriana |
+| 2018 | Scholarship, Colombian General Royalty System |

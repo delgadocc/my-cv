@@ -1,10 +1,10 @@
 version: 1
 project:
-  title: Jane Doe
-  description: Personal website of Jane Doe, Assistant Professor at Example University, building open-source tools for data science.
+  title: Cristhian C. Delgado F.
+  description: Personal website of Cristhian C. Delgado F., Assistant Research Fellow at University of Otago.
   # thumbnail: images/profile-thumbnail.webp
   # authors:
-  #   - name: Jane Doe
+  #   - name: Cristhian C. Delgado F.
   #     email: jane.doe@example.com
   #     orcid: 0000-0000-0000-0000
   #     url: https://example.com
@@ -36,13 +36,10 @@ project:
     - file: index.md
     - file: pages/about.md
     - file: pages/research.md
-    - file: pages/software.md
     - file: pages/teaching.md
-    - file: pages/talks.md
     - file: pages/awards.md
     - file: pages/services.md
     - file: pages/contact.md
-    - file: pages/news.md
     - file: pages/blog.md
     - pattern: blog/*.md
       hidden: true
