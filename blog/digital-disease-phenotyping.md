@@ -16,8 +16,6 @@ keywords:
   - Precision Agriculture
 ---
 
-# Digital Disease Phenotyping with UAVs
-
 Monitoring plant diseases at scale is one of the biggest bottlenecks in modern agriculture. In this project, I worked on a **high-throughput phenotyping pipeline** to detect *Rice Hoja Blanca Virus (RHBV)* using UAV imagery and machine learning.
 
 The goal: replace slow, subjective field evaluations with a **fast, scalable, and data-driven approach**.
@@ -130,10 +128,7 @@ Their contributions were essential to advancing high-throughput phenotyping for 
 
 ## 🔗 More Information
 
-- Drone-assisted breeding story (CIAT):  
-  https://alliancebioversityciat.org/stories/how-drone-assisted-breeding-can-help-stop-rice-hoja-blanca-disease  
-
-- IEEE publication:  
-  https://ieeexplore.ieee.org/document/8897854/  
+- [SpaceBase Challenge Presentation](https://ieeexplore.ieee.org/document/8897854/) 
+- [Drone-assisted breeding story (CIAT)](https://alliancebioversityciat.org/stories/how-drone-assisted-breeding-can-help-stop-rice-hoja-blanca-disease) 
 
 ---

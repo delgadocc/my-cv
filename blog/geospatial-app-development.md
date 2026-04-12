@@ -17,9 +17,7 @@ keywords:
   - Agricultural Data Systems
 ---
 
-# Geospatial App Development for Agricultural Data Systems
-
-Agricultural systems increasingly require **digital tools** to manage, analyze, and standardize field data. In this project, we developed **FLAR-app V1.0**, a geospatial web application designed for agricultural data collection and farm management in rice production systems.
+Agricultural systems increasingly require **digital tools** to manage, analyze, and standardize field data. In this project, we developed **FLAR-app**, a geospatial web application designed for agricultural data collection and farm management in rice production systems.
 
 The goal is to move from fragmented, manual data collection to a **structured, map-based digital workflow**.
 
@@ -91,7 +89,6 @@ We acknowledge support from:
 
 ## 🔗 More Information
 
-- FLAR-app manual:  
-  https://strapi-fontagro.nyc3.cdn.digitaloceanspaces.com/legacy/uploads/productos/18105_-_Producto_3_(Apr).pdf
+- [FLAR-app manual](https://strapi-fontagro.nyc3.cdn.digitaloceanspaces.com/legacy/uploads/productos/18105_-_Producto_3_(Apr).pdf)
 
 ---

@@ -17,8 +17,6 @@ keywords:
   - Deep Learning
 ---
 
-# Satellite-Based AI Emulators for Methane Monitoring
-
 Monitoring methane (CH₄) emissions at scale is a major challenge in climate science, particularly in agricultural systems. In this project, I developed **AI-based emulators** to accelerate methane emission estimation using satellite observations and atmospheric models.
 
 The goal: replace **computationally expensive physical simulations** with **fast, scalable, and data-driven models**.
@@ -173,15 +171,14 @@ We acknowledge collaboration from:
 
 This work has been further supported and recognized through:
 
-- **Space for Planet Earth Challenge (2024) — Grand Prize:** Awarded for advancing satellite-based methane monitoring using AI.  
-- **Google PhD Fellowship (2023):** Awarded for research in machine learning.  
-- **PhD Scholarship (2021):** Colombian Ministry of Science, Technology and Innovation.  
+- [Space for Planet Earth Challenge (2024) — Grand Prize](https://spacebase.co/news-and-events/university-of-otago-and-methane-mavericks-win-grand-prizes-at-space-for-planet-earth-challenge/): Awarded for advancing satellite-based methane monitoring.  
+- [Google PhD Fellowship (2023)](https://research.google/programs-and-events/phd-fellowship/recipients/?filtertab=2023): Awarded for research in machine learning.  
+- [PhD Scholarship (2021)](https://minciencias.gov.co/convocatorias/formacion-y-vinculacion-capital-humano-alto-nivel/convocatoria-doctorados-en-el/): Colombian Ministry of Science, Technology and Innovation.  
 
 ---
 
 ## 🔗 More Information
 
-- SpaceBase Challenge Presentation:  
-  https://www.youtube.com/watch?v=y2kKrq-dO-k 
+- [SpaceBase Challenge Presentation](https://www.youtube.com/watch?v=y2kKrq-dO-k) 
 
 ---

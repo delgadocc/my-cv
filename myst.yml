@@ -39,10 +39,13 @@ project:
     - file: pages/teaching.md
     - file: pages/awards.md
     - file: pages/services.md
+    - title: Portfolio
+      children:
+        - file: blog/satellite-methane-monitoring.md
+        - file: blog/geospatial-app-development.md
+        - file: blog/digital-disease-phenotyping.md
     - file: pages/contact.md
-    - file: pages/blog.md
-    - pattern: blog/*.md
-      hidden: true
+
 site:
   options:
     logo: logo.png

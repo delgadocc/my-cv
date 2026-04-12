@@ -30,10 +30,6 @@ description: Cristhian C. Delgado F., Assistant Research Fellow at University of
 
 **Research Interests:** Remote Sensing (RS), Artificial Intelligence (AI), Geographic Information Systems (GIS), Internet of Things (IoT).
 
-[CV (PDF)](cv.pdf) |
-[LinkedIn](https://www.linkedin.com/in/ccdelgado) |
-[GitHub](https://github.com/delgadocc) |
-
 :::
 ::::
 
@@ -41,34 +37,27 @@ description: Cristhian C. Delgado F., Assistant Research Fellow at University of
 
 ## Featured Projects
 
-::::{grid} 2 2 4 4
-
-:::{card}
-:link: https://mystmd.org
-![mystmd](pages/images/myst.webp)
-+++
-**MyST**
-:::
+::::{grid} 1 1 3 3
 
 :::{card}
 :link: /blog/satellite-methane-monitoring
-![jupyter-book](pages/images/jupyter-book.webp)
+![satellite](img/satellite.svg)
 +++
-**Jupyter Book**
+**Satellite Remote Sensing**
 :::
 
 :::{card}
-:link: https://jupyter.org
-![jupyter](pages/images/jupyter.webp)
+:link: /blog/geospatial-app-development
+![map](img/map.svg)
 +++
-**Jupyter**
+**Geospatial GIS Apps**
 :::
 
 :::{card}
 :link: /blog/digital-disease-phenotyping
-![python](pages/images/python.webp)
+![drone](img/drone.svg)
 +++
-**Python**
+**UAV Photogrammetry**
 :::
 
 ::::
